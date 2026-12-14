@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#59bee7">
+<title>知识精灵大冒险</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="知识精灵">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<main id="game" data-screen="start">
+ <canvas id="sky" aria-hidden="true"></canvas>
+ <div id="console">
+  <canvas id="mobileLogo" width="450" height="85" aria-hidden="true"></canvas>
+  <header>
+   <button id="stash" class="stone" aria-label="离线保存和安装到桌面">正在保存</button>
+   <button class="stone" id="location" aria-label="区域地图"></button>
+   <button id="medals" aria-label="训练师卡片和徽章盒"></button>
+   <div id="system">
+    <button class="stone square" id="speaker" aria-label="开关声音"></button>
+    <button class="stone square" id="parent" aria-label="家长战报" title="长按 2 秒打开家长战报"></button>
+   </div>
+  </header>
+  <section id="screen" class="frame">
+   <canvas id="stage" width="480" height="288" aria-label="探索与对战"></canvas>
+   <div id="curtain"></div>
+  </section>
+  <section id="panel"></section>
+ </div>
+ <div id="intro">
+  <canvas id="logo" width="450" height="85" role="img" aria-label="知识精灵大冒险"></canvas>
+  <div id="cards"></div>
+  <div class="frame" id="welcome"><canvas id="doctor" width="58" height="58"></canvas><div><b>智慧博士</b><p id="greeting">小训练师，选一只精灵，和它一起出发吧！</p></div></div>
+ </div>
+ <div id="sheet" class="frame" hidden></div>
+ <div id="toast" role="status"></div>
+ <div id="warning" hidden></div>
+</main>
+<script src="js/voices.js"></script>
+<script src="js/default-bank.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/pixel.js"></script>
+<script src="js/monsters.js"></script>
+<script src="js/world.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/offline.js"></script>
+<script src="js/play.js"></script>
+</body></html>
